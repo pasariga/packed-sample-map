@@ -1,0 +1,3 @@
+include examples/demo.py
+include examples/native_replay.py
+include examples/NATIVE.md
